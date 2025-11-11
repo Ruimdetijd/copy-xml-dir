@@ -1,0 +1,28 @@
+{
+  "name": "copy-xml-dir",
+  "version": "0.1.0",
+  "description": "CLI utility to copy a directory tree and shift XML text content",
+  "main": "dist/index.js",
+  "bin": {
+    "copyxmldir": "dist/index.js"
+  },
+  "license": "MIT",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "copy": "tsx src/index.ts",
+    "start": "node dist/index.js",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "prepare": "npm run build"
+  },
+  "dependencies": {
+    "@xmldom/xmldom": "^0.8.10",
+    "nwsapi": "^2.2.7"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.30",
+    "tsx": "^4.9.3",
+    "typescript": "^5.3.3",
+    "vitest": "^1.3.1"
+  }
+}
