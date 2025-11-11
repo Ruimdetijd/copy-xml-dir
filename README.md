@@ -1,6 +1,7 @@
-# copy-xml-dir (written by CoPilot!)
-
+# copy-xml-dir 
 CLI tool  that recursively copies a source directory to a new destination, shifting every XML text node's characters by one position in the alphabet.
+
+The tool is completely written by CoPilot, because it is a very simple and non-critical tool.
 
 ## Features
 
